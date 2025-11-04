@@ -102,6 +102,3 @@ mgm 관련(간단)
 ```bash
 docker exec -it mongo mongosh --eval 'db.getSiblingDB("go_crud").users.find().toArray()'
 ```
-
-원하면:
-- docker-compose 파일 추가, 테스트 케이스, email 인덱스 적용 스크립트 등을 추가해 드립니다.
